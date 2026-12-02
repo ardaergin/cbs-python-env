@@ -1,0 +1,18 @@
+# Module packages to leave out of the RA and local lists; see README.md.
+
+# On Windows, `pip install -r` refuses to replace pip itself
+pip
+
+# Build tools and Python 2 leftovers that nothing here imports
+atomicwrites
+docopt
+docrep
+glob2
+intervaltree
+liac-arff
+netifaces
+scandir
+simplegeneric
+
+# matplotlib pulls it in again, at a version that has a wheel
+kiwisolver

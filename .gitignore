@@ -1,0 +1,11 @@
+# Local Python virtual environments
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# macOS / Windows metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,58 @@
+# Packages on top of modules.sh
+
+# Graph analysis
+igraph
+leidenalg
+
+# Modeling & data
+scikit-learn
+statsmodels
+polars
+pyreadstat
+pyarrow
+
+# Econometrics & survival
+lifelines
+
+# Inequality & segregation (PySAL)
+inequality
+segregation
+
+# Geospatial
+geopandas
+osmnx
+folium
+geopy
+
+# Visualization
+seaborn
+plotly
+
+# Utilities
+arrow
+tqdm
+XlsxWriter
+line-profiler
+
+# Local web apps
+fastapi
+uvicorn
+python-multipart
+
+# Tabular baselines
+lightgbm
+
+# Experiment tracking
+mlflow==3.18.0
+
+# Tuning
+optuna==5.1.0
+
+# PyTorch and PyG (CUDA 12.8 build)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+-f https://data.pyg.org/whl/torch-2.11.0+cu128.html
+torch_geometric==2.8.1
+
+# Model interpretability
+captum

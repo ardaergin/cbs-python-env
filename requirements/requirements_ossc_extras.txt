@@ -1,0 +1,5 @@
+# Packages on top of modules.sh + requirements.txt
+
+# low-level Graph Neural Network library for PyTorch and PyG
+# > The RA does not need it since its for neighbour sampling during training.
+pyg_lib
